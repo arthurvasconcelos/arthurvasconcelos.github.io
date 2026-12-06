@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:03:42.936Z",
+  "generatedAt": "2026-12-06T12:59:31.608Z",
   "repos": {
     "a11y-hud": {
       "name": "a11y-hud",
@@ -9,7 +9,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 10,
-      "fetchedAt": "2026-11-29T13:03:43.260Z"
+      "fetchedAt": "2026-12-06T12:59:31.983Z"
     },
     "overseer": {
       "name": "overseer",
@@ -19,7 +19,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
-      "fetchedAt": "2026-11-29T13:03:43.455Z"
+      "fetchedAt": "2026-12-06T12:59:32.258Z"
     },
     "seedling": {
       "name": "seedling",
@@ -29,7 +29,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 1,
-      "fetchedAt": "2026-11-29T13:03:43.704Z"
+      "fetchedAt": "2026-12-06T12:59:32.472Z"
     },
     "driverseat": {
       "name": "driverseat",
@@ -39,7 +39,7 @@
       "forks": 0,
       "watchers": 0,
       "openIssues": 0,
-      "fetchedAt": "2026-11-29T13:03:43.959Z"
+      "fetchedAt": "2026-12-06T12:59:32.734Z"
     },
     "vue-izitoast": {
       "name": "vue-izitoast",
@@ -49,8 +49,8 @@
       "forks": 22,
       "watchers": 5,
       "openIssues": 33,
-      "fetchedAt": "2026-11-29T13:03:44.126Z",
-      "downloads": 95687
+      "fetchedAt": "2026-12-06T12:59:32.966Z",
+      "downloads": 95281
     },
     "vue-cbsc": {
       "name": "vue-cbsc",
@@ -60,62 +60,62 @@
       "forks": 2,
       "watchers": 1,
       "openIssues": 2,
-      "fetchedAt": "2026-11-29T13:03:44.647Z",
-      "downloads": 485
+      "fetchedAt": "2026-12-06T12:59:33.538Z",
+      "downloads": 492
     }
   },
   "packages": {
     "npm:a11y-hud": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.033Z"
+      "fetchedAt": "2026-12-06T12:59:34.128Z"
     },
     "npm:@a11y-hud/react": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.171Z"
+      "fetchedAt": "2026-12-06T12:59:34.240Z"
     },
     "npm:@a11y-hud/vue": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.285Z"
+      "fetchedAt": "2026-12-06T12:59:34.343Z"
     },
     "npm:@a11y-hud/angular": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.399Z"
+      "fetchedAt": "2026-12-06T12:59:34.488Z"
     },
     "npm:@a11y-hud/svelte": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.521Z"
+      "fetchedAt": "2026-12-06T12:59:34.608Z"
     },
     "npm:@a11y-hud/solid": {
       "version": "1.0.3",
-      "fetchedAt": "2026-11-29T13:03:45.637Z"
+      "fetchedAt": "2026-12-06T12:59:34.704Z"
     },
     "brew:overseer": {
       "version": "0.28.2",
-      "fetchedAt": "2026-11-29T13:03:45.780Z"
+      "fetchedAt": "2026-12-06T12:59:34.938Z"
     },
     "pypi:overseer-sdk": {
       "version": "0.1.2",
-      "fetchedAt": "2026-11-29T13:03:45.806Z"
+      "fetchedAt": "2026-12-06T12:59:34.999Z"
     },
     "npm:overseer-sdk": {
       "version": "0.1.2",
-      "fetchedAt": "2026-11-29T13:03:45.927Z"
+      "fetchedAt": "2026-12-06T12:59:35.115Z"
     },
     "pypi:sqlalchemy-seedling": {
       "version": "1.0.0",
-      "fetchedAt": "2026-11-29T13:03:45.934Z"
+      "fetchedAt": "2026-12-06T12:59:35.146Z"
     },
     "github:pair@driverseat": {
       "version": "0.1.0",
-      "fetchedAt": "2026-11-29T13:03:46.070Z"
+      "fetchedAt": "2026-12-06T12:59:35.394Z"
     },
     "npm:vue-izitoast": {
       "version": "1.2.1",
-      "fetchedAt": "2026-11-29T13:03:46.180Z"
+      "fetchedAt": "2026-12-06T12:59:35.489Z"
     },
     "npm:vue-cbsc": {
       "version": "1.0.1",
-      "fetchedAt": "2026-11-29T13:03:46.290Z"
+      "fetchedAt": "2026-12-06T12:59:35.594Z"
     }
   }
 }
